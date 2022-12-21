@@ -55,4 +55,14 @@ try {
 `
 De esta manera quedaron bien implmentadas las pruebas.
 
-Con las pruebas implmetnadas probamos con una cobertura de código del 95%, adjuntamos las capturas de suefire y de 
+Con las pruebas implmetnadas probamos con una cobertura de código del 95%, adjuntamos las capturas de surefire y de jacoco:
+
+Surefire:
+ 
+![image](https://user-images.githubusercontent.com/115668275/209016247-ca644a31-66de-4ee8-bdbd-5f5e537a8aa6.png)
+
+
+Jacoco:
+
+![image](https://user-images.githubusercontent.com/115668275/209016289-37349ead-da1d-46da-934d-30e63f6016c6.png)
+
