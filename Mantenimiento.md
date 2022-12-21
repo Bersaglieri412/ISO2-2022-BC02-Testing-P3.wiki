@@ -100,7 +100,7 @@ Cambiado a static todos esos mensajes en las clases:
 7.	Vamos_que_tu_puedes.java
 
 
-A los cambios dados por el plugin PMD los consideraremos cambio 1, y a los cambios que nos pide FindBugs los llamaremos cambio 2, puesto que todos se peuden realizar en una misma iteración, lo consideraremos dentro del mismo cambio de versión, que será de la 0.0.1 a la 0.0.2.
+A los cambios dados por el plugin PMD los consideraremos cambio 1, y a los cambios que nos pide FindBugs los llamaremos cambio 2, puesto que todos se peuden realizar en una misma iteración, lo consideraremos dentro del mismo cambio de versión, que será de la 0.0.2 del testing a la versión 0.0.3.
 
 ### 2.5-Prioridad asignada 
 En un principio, como son pocos cambios y todos de poca relevancia a nivel de cambios en el código, todos tendrán asignada la misma prioridad, que llamaremos 1. Así pues se puede proceder a asignar Cargos
