@@ -126,6 +126,23 @@ A continuación, adjuntamos un resumen de la ejecución del plan de mantenimient
 ### 3.1-Resumen de la ejecución del plan de mantenimiento
 El plan de mantenimiento se ha ejecutado según lo previsto, cada persona encargada se ha hecho cargo de su trabajo en el tiempo estimado o menos. En el caso de los cambios en el código no fue necesaria ni una hora, pero a la hora de tratar con errores en Maven, llegamos a esa hora y un poco más. Por esto la ejecución de este plan no ha durado más de un día laboral, con lo que se sigue con el plan de acabar el día 21 de Diciembre.
 
+### 3.2-Análisis según PMD y BugFinder
+El informe que nos ha generado el código con las nuevas correcciones se encuentra subido en github, sustituyendo al anterior, algunas cosas a destacar es que ya no tendríamos ningún error a resolver:
+
+Duplicados: 
+
+![image](https://user-images.githubusercontent.com/115668275/208988009-c2b68617-6013-4b76-b4d1-622c9dbd8faf.png)
+
+PMD:
+  
+![image](https://user-images.githubusercontent.com/115668275/208988066-c0551b7b-8519-4fc4-a505-afe5d28b8f27.png)
+
+FindBugs:
+ 
+![image](https://user-images.githubusercontent.com/115668275/208988081-6ffc1cef-fc5f-49b8-8d84-69e8482910a4.png)
+
+
+Este vacío en esas páginas nos indica que todo el mantenimiento correctivo ha sido llevado a cabo correctamente.
 
 
 
