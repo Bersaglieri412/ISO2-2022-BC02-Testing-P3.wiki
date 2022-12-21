@@ -1,0 +1,1 @@
+Hemos realizado el testing sobre el ejercicio implmentado por nuestros compañeros. Los resultados están adjuntos en el word correspondiente.
