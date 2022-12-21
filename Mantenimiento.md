@@ -145,5 +145,10 @@ FindBugs:
 Este vacío en esas páginas nos indica que todo el mantenimiento correctivo ha sido llevado a cabo correctamente.
 
 
+### 3.3-Informe de calidad
+En cuanto a estándares de calidad de lo que más podremos hablar será de mantenibilidad del código y de reducción de bugs. 
+Empezando por el segundo aspecto, hemos visto que en teoría ya no quedaría ningún bug según los plugins que hemos elegido de Maven, con lo que habríamos pasado de tener 10 bugs a 0.
+
+En términos de mantenibilidad no habríamos cambiado nada del código que afectara para ello, con lo que el código es igual de mantenible que lo era después de su implementación. En este caso se trata de un código fácilmente mantenible, pues tiene muchas clases con pocas líneas de código y se reutiliza así mismo. Algún problema detectado y que sería un posible cambio añadido a futuro, sería uno de los bugs que hemos tenido que corregir, en este acso la variable que cambiamos a static. Hemos tenido que cambiar esta misma variable en diez clases, tal vez sería lógico hacer o bien otra clase que comparta esa variable con todas o tenerla como recurso compartido para no tener que realizar tantos cambios sobre un mismo asunto, pero ese sería tema de otra mantenibilidad. 
 
 
