@@ -115,8 +115,18 @@ Además dentro de los issues, abriremos los correspondientes para aprobar los ca
 * [Issue](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/issues/3) realización cambio 2
 
 
+El día 20 de Diciembre se comienza con el Mantenimiento, y se espera no tardar más de un día laboral, con lo que este mantenimiento debería **finalizar el día 21 de Diciembre**
 
- 
+### 2.7-Explicación cambios realizados
+De los cambios realizados poco más hay que explicar al margen de lo que ya nos dice el propio informe. En el caso de los cambios propuestos por PMD nos encontramos con un mantenimiento correctivo corrigiendo el uso de paréntesis en varias decisiones que potencialmente podría haber causado fallos en un futuro.
+En el caso de cambios propuestos por BugFinder nos encontramos ante el mismo tipo de mantenimiento, correctivo, pues dos variables que, a pesar de no ser cruciales para el código, estaban declaradas como Final. Esto podría haber causado algún problema en el futuro si cualquier función cambiara por cualquier motivo; las cambiamos pues a static. Este mantenimiento podríamos considerarlo también preventivo pues trata de corregir un posible fallo a futuro, pero como al final lo que hacemos es corregir un defecto producido por el programador mientras hacía el código, lo consideraremos correctivo a pesar de que por ahora no produzca ni vaya a producir fallo.
+
+## 3-Informe de la ejecución
+A continuación, adjuntamos un resumen de la ejecución del plan de mantenimiento realizado en el punto anterior
+### 3.1-Resumen de la ejecución del plan de mantenimiento
+El plan de mantenimiento se ha ejecutado según lo previsto, cada persona encargada se ha hecho cargo de su trabajo en el tiempo estimado o menos. En el caso de los cambios en el código no fue necesaria ni una hora, pero a la hora de tratar con errores en Maven, llegamos a esa hora y un poco más. Por esto la ejecución de este plan no ha durado más de un día laboral, con lo que se sigue con el plan de acabar el día 21 de Diciembre.
+
+
 
 
 
