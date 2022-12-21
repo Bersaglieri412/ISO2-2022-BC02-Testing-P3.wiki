@@ -19,35 +19,34 @@ Ahora que ya tenemos un informe en el que basarnos y posibles errores que correg
 Basándonos en el informe anterior, podemos definir unos cuantos cambiso a llevar cabo, esots los divideremos en dos categorías según el plugin que los ha detectado.
 
 Detectados por PMD:
-
-	 En la clase ControlCuentaCorriente.java
-		 -Useless parentheses Line 20
-		 -Useless parentheses Line 22
-		 -Useless parentheses Line 24
+ * En la clase ControlCuentaCorriente.java
+    * Useless parentheses Line 20
+    * Useless parentheses Line 22
+    * Useless parentheses Line 24
 
 Detectados por FindBugs:
 
-	En la clase Ahorra_Ahora_que_Puedes.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Ahorra_Ahora_que_Puedes.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Bienvenido_a_la_vida_adulta.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Bienvenido_a_la_vida_adulta.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Confort.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Confort.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Cuenta_por_defecto.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Cuenta_por_defecto.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Independizate_que_va_siendo_hora.java:
-		-Unreadfield: should this field be static? Line 5
+* En la clase Independizate_que_va_siendo_hora.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Saltando_del_nido.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Saltando_del_nido.java:
+  * Unreadfield: should this field be static? Line 5
 
-	En la clase Vamos_que_tu_puedes.java:
--Unreadfield: should this field be static? Line 5
+* En la clase Vamos_que_tu_puedes.java:
+  * Unreadfield: should this field be static? Line 5
 
 Damos por sobreentendido que cada clase está en el mismo paquete que sería:
-com.mycompany.cuentacorriente.<Clase>
+**com.mycompany.cuentacorriente.<Clase>**
 
