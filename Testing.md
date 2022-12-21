@@ -66,3 +66,6 @@ Jacoco:
 
 ![image](https://user-images.githubusercontent.com/115668275/209016289-37349ead-da1d-46da-934d-30e63f6016c6.png)
 
+Puesto que al ejecutar las pruebas por primera vez bien implmentadas ya nos ha dado un éxito del 100%, no es necesario implemetnar ningún cambio en el código original, aumetnaremos el número de versión con un patch a la 0.0.2 pues se han añadido las clases de prueba al código de manera que se puedan usar a posteriori en el mantenimiento.
+
+Con esto damos por finalizado el testing.
