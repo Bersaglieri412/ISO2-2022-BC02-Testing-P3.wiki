@@ -146,8 +146,18 @@ FindBugs:
 
 Este vacío en esas páginas nos indica que todo el mantenimiento correctivo ha sido llevado a cabo correctamente.
 
+### 3.3-Comparativa con la versión original o primer release
+Como ya tenemos adjutnadas capturas de los dos estados del proyecto, ahora adjuntaremos el site para que se pueda ver una comparativa en profundidad:
 
-### 3.3-Informe de calidad
+* Site inicial (Actualmente en rama main):
+
+  * [Site original](https://htmlpreview.github.io/?https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/blob/Mantenimiento/CuentaCorriente%20V%200.0.2/target/site/index.html)
+
+* Site posterior al mantenimiento (Actualmente en rama mantenimiento):
+
+  * [Site post-mantenimiento](https://htmlpreview.github.io/?https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/blob/Mantenimiento/CuentaCorriente%20V%200.0.3/target/site/index.html)
+
+### 3.4-Informe de calidad
 En cuanto a estándares de calidad de lo que más podremos hablar será de mantenibilidad del código y de reducción de bugs. 
 Empezando por el segundo aspecto, hemos visto que en teoría ya no quedaría ningún bug según los plugins que hemos elegido de Maven, con lo que habríamos pasado de tener 10 bugs a 0.
 
