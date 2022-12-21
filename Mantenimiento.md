@@ -149,13 +149,29 @@ Este vacío en esas páginas nos indica que todo el mantenimiento correctivo ha 
 ### 3.3-Comparativa con la versión original o primer release
 Como ya tenemos adjutnadas capturas de los dos estados del proyecto, ahora adjuntaremos el site para que se pueda ver una comparativa en profundidad:
 
-* Jacoco del Site inicial (Actualmente en rama main):
+* Site inicial (Actualmente en rama main):
 
   * [Site original](https://htmlpreview.github.io/?https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/blob/Mantenimiento/CuentaCorriente%20V%200.0.2/target/site/surefire-report.html)
 
-* Jacoco Site posterior al mantenimiento (Actualmente en rama mantenimiento):
+* Site posterior al mantenimiento (Actualmente en rama mantenimiento):
 
   * [Site post-mantenimiento](https://htmlpreview.github.io/?https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/blob/Mantenimiento/CuentaCorriente%20V%200.0.2/target/site/summary.html)
+
+Comprobamos eso sí que tanto las pruebas con jacoco y suefire no han fallado al volverlas a realizar en el mantenimiento, y en este caso podemos ver que siguen igual cerca de un 100% de cobertura y de éxito:
+
+Jacoco:
+
+![image](https://user-images.githubusercontent.com/115668275/208997284-478e448e-88cd-417c-8167-c4fa6ebb9d90.png)
+
+Sufire:
+
+![image](https://user-images.githubusercontent.com/115668275/208997172-af27e0aa-38ae-4577-af87-3f80fe9c5a13.png)
+
+### 3.4-Estudio resolución de cambios
+
+Finalmente, tras comprobar que todo sigue igual, el testing sigue correcto y se ha lelgado al nievel esperado con la mantenibilidad, decidimos hacer un pull request hacia la rama main con la nueva versión y sacaremos otra release asegurándonos de haber cambiado el número del patch a 0.0.3
+
+Esta release será la [siguiente](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/releases/tag/Release-V0.0.3)
 
 ### 3.4-Informe de calidad
 En cuanto a estándares de calidad de lo que más podremos hablar será de mantenibilidad del código y de reducción de bugs. 
