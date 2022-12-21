@@ -55,7 +55,7 @@ try {
 `
 De esta manera quedaron bien implmentadas las pruebas.
 
-Con las pruebas implmetnadas probamos con una cobertura de código del 95%, adjuntamos las capturas de surefire y de jacoco:
+Con las pruebas implemetnadas probamos con una cobertura de código del 95%, adjuntamos las capturas de surefire y de jacoco:
 
 Surefire:
  
