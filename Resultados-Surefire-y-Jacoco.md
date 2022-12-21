@@ -1,8 +1,8 @@
-Resultados iniciales: [Testing V.0.0.1](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/tree/main/CuentaCorriente%20V%200.0.1)  
-* [Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.1.0/target/site/index.html)  
 
-Resultados tras aplicar cambios: [Testing V.0.0.2](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/tree/main/CuentaCorriente%20V%200.0.2)  
-* [Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.2.0/target/site/index.html)  
+Resultados tras testing: [Testing V.0.0.2](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/tree/main/CuentaCorriente%20V%200.0.2)  
+* [Informe HTML](https://github.com/Bersaglieri412/ISO2-2022-BC02-Testing-P3/blob/main/CuentaCorriente%20V%200.0.2/target/site/index.html)  
+
+Puesto que no hemos realizado ningún cambio en el testing ni en el mantenimiento se ha visto afectado los resultados del anterior testing, no hay comparativa, pues serían dos imágenes iguales, adjuntamos pues únicamente los resultadosen html y en png.
 
 # Resultados Surefire
 
