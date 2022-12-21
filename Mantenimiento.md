@@ -50,3 +50,17 @@ Detectados por FindBugs:
 Damos por sobreentendido que cada clase está en el mismo paquete que sería:
 **com.mycompany.cuentacorriente.<Clase>**
 
+### 2.2-Análisis viabilidad
+
+Entendemos que este tipo de cambio es un cambio menor dentro del proyecto, pues consiste en modificar únicamente unas pocas líneas de código, en algunas de hecho solo hay que borrar paréntesis. Entendemos que como mucho este cambio nos llevaría como pareja, una hora trabajando, es por ello por lo que vemos viable realizar todos los cambios que nos han sido propuestos en los informes. 
+Procedemos ahora a la aprobación de los cambios.
+
+### 2.3-Registro de aprobación de cambios
+
+En este caso los encargados del mantenimiento aprobamos todos los cambios propuestos en el informe mencionados en el punto 2.1 de resumen inicial.
+
+### 2.4-Correcciones
+
+Aportamos capturas de los cambios propuestos. Como en este caso concreto los cambios a realizar son todos los mismos, pero en distintas clases, pondremos capturas de un ejemplo de cambio en una única clase:
+
+
