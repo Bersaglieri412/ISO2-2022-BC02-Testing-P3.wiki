@@ -1,12 +1,14 @@
 ## 1.Resumen inicial
 Para tener algo en lo que basarnos a la hora de hacer un resumen sobre el estado actual del proyecto, nos iremos al pom, en concreto al site generado por los plugin PMD y BugFinder, adjuntamos las capturas de los siguientes plugins:
-PMD:
+
+**PMD:**
  
 ![image](https://user-images.githubusercontent.com/115668275/208984413-da58942f-3c47-4eb5-a0d6-da49123516ed.png)
 
 Empezaremos pues por los defectos que nos ha encontrado este plugin, tenemos únicamente tres que corresponderían a un fallo de escritura de código, paréntesis innecesarios encontrados en tres sitios diferentes.
 Se puede consultar este informe más en profundidad en la wiki del proyecto.
-BugFinder:
+
+**FindBug:**
   
 ![image](https://user-images.githubusercontent.com/115668275/208984443-a187a6e2-c73a-44f6-8ce7-9677ac5273a2.png)
 
@@ -52,7 +54,7 @@ Damos por sobreentendido que cada clase está en el mismo paquete que sería:
 
 ### 2.2-Análisis viabilidad
 
-Entendemos que este tipo de cambio es un cambio menor dentro del proyecto, pues consiste en modificar únicamente unas pocas líneas de código, en algunas de hecho solo hay que borrar paréntesis. Entendemos que como mucho este cambio nos llevaría como pareja, una hora trabajando, es por ello por lo que vemos viable realizar todos los cambios que nos han sido propuestos en los informes. 
+Entendemos que este tipo de cambio es un cambio menor dentro del proyecto, pues consiste en modificar únicamente unas pocas líneas de código, en algunas de hecho solo hay que borrar paréntesis. Pensamos que como mucho este cambio nos llevaría como pareja, una hora trabajando, es por ello por lo que vemos viable realizar todos los cambios que nos han sido propuestos en los informes. 
 Procedemos ahora a la aprobación de los cambios.
 
 ### 2.3-Registro de aprobación de cambios
