@@ -1,4 +1,14 @@
-## Ejercicio Testing número 3
+##Ejercicio 3
+Este ejercicio ha sido implementado por:
+
+* Diego Cordero
+* Alejandro Medina
+
+Y del testing y mantenmiento se han encargado:
+* Juan Caravantes
+* Rosa María Fernández-Baíllo
+
+## Del ejercicio
 
 En este ejercicio se ha implmentado el código correspondiente a las cuentas de un banco y sus condicones.Posteriormente se le ha realizado un testing sobre el mismo y después se le ha realiazdo un mantenimiento principalmente correctivo.
 
